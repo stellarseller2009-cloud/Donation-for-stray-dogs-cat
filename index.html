@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate for Stray Animals</title>
+
+  <!-- Part 1: PayPal SDK -->
+  <script 
+    src="https://www.paypal.com/sdk/js?client-id=BAAZZOCkvci--etUypVJCqVCzy9UtWxeZP9FuvzWtlVcgl_E_MEWgZc2NOrzNysHIPxSOtvSfXd5jwdRR4&components=hosted-buttons&disable-funding=venmo&currency=USD">
+  </script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      color: #ff6b6b;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+    .gallery img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐾 Help Feed Stray Dogs & Cats 🐾</h1>
+  <p>Your kindness helps feed and care for stray animals. Every donation makes a difference! 💙</p>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+    <img src="https://place-puppy.com/300x200" alt="Stray dog eating">
+    <img src="https://placekitten.com/300/200" alt="Stray cat">
+    <img src="https://place-puppy.com/301x200" alt="Hungry puppy">
+    <img src="https://placekitten.com/301/200" alt="Abandoned kitten">
+  </div>
+
+  <!-- Part 2: PayPal Hosted Button -->
+  <div id="paypal-container-PGKQXES2YLYBW"></div>
+  <script>
+    paypal.HostedButtons({
+      hostedButtonId: "PGKQXES2YLYBW",
+    }).render("#paypal-container-PGKQXES2YLYBW")
+  </script>
+
+  <footer>
+    💕 Thank you for helping stray animals live better lives.
+  </footer>
+</body>
+</html>
